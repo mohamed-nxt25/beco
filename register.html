@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="shortcut icon" href="./assets/img/Beco-Logo2-01.png" type="image/x-icon">
+</head>
+
+<body>
+    <div class="login-container">
+        <img src="./assets/Beco-Logo2-01.png" alt="Company Logo" class="logo">
+        <h2>Register</h2>
+        <form action="#" method="post">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+
+            <label for="country">Country</label>
+            <select id="country" name="country" required>
+                <option>Select your country</option>
+                <option>Somalia</option>
+                <option>Canada</option>
+                <option>United Kingdom</option>
+                <option>Australia</option>
+                <option>India</option>
+                <option>Nehterlands</option>
+            </select>
+
+            <label for="Region">Region</label>
+            <select id="country" name="country" required>
+                <option>Select your region</option>
+                <option>Banaadir</option>
+                <option>Shabellada Hoose</option>
+                <option>Shabellada Dhexe</option>
+                <option>Nugaal</option>
+                <option>Gedo</option>
+                <option>Galmudug</option>
+                <option>Awdal</option>
+            </select>
+            <div id="gender">
+                <label for="Gender">Gender:</label>
+                <input type="radio" name="Gender" id="Gender">Male
+                <input type="radio" name="Gender" id="Gender">Female
+
+            </div>
+            <div id="DOB">
+                <label for="DOB">Date Of Birth</label>
+                <input type="date" name="DOB" id="DOB">
+            </div>
+            <button type="submit">Register</button>
+            <div class="reset">
+                <button type="reset">Reset your data</button>
+            </div>
+            
+        </form>
+        <p>Already have an account? <a href="login.html">Login</a></p>
+
+        
+    </div>
+    
+</body>
+
+</html>
